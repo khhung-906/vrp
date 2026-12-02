@@ -387,12 +387,11 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--brand); outline
     <div class="affiliations">Stanford University</div>
     <div class="equal-contrib"><sup>*</sup>Equal contribution</div>
     <div class="links">
-      <!-- TODO: replace # with the real paper / arXiv / code links -->
-      <a class="link-btn" href="#" aria-label="Paper">
+      <a class="link-btn" href="https://arxiv.org/pdf/2611.38518" target="_blank" rel="noopener" aria-label="Paper">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
         Paper
       </a>
-      <a class="link-btn" href="#" aria-label="arXiv">
+      <a class="link-btn" href="https://arxiv.org/abs/2611.38518" target="_blank" rel="noopener" aria-label="arXiv">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 4v16"/></svg>
         arXiv
       </a>
@@ -562,8 +561,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--brand); outline
     <h2 class="section-title">BibTeX</h2>
     <div class="code-wrap">
       <button class="copy-btn" id="copy-bibtex" type="button" aria-label="Copy BibTeX">Copy</button>
-      <!-- TODO: add the BibTeX entry -->
-      <pre class="code"><code id="bibtex-code"></code></pre>
+      <pre class="code"><code id="bibtex-code">@article{hung2026vrp,
+  title   = {Vision Pretraining for Efficient Online Reinforcement Learning},
+  author  = {Hung, Kuo-Han and Dong, Perry and Sadigh, Dorsa and Finn, Chelsea},
+  journal = {arXiv preprint arXiv:2611.38518},
+  year    = {2026}
+}</code></pre>
     </div>
   </div>
 </section>
