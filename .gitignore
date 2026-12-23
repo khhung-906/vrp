@@ -1,1 +1,17 @@
+__pycache__/
+*.py[cod]
+*.out
+*.err
+*.log
+wandb/
+/.venv/
+
+# demos and runs
+/data/
+/runs/
+/local_runs/
+*.hdf5
+
+# analysis outputs
+/results/
 .DS_Store
